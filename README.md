@@ -1,2 +1,2 @@
-# Comet-DML
-Pipeline for comet assay segmentation → morphometrics → grading (DeepComet + GamaComet).
+# DNA-Damage
+A Reproducible Comet-Assay Pipeline: Segmentation, Morphometrics, and Binary Grading with Auditable Ablations
