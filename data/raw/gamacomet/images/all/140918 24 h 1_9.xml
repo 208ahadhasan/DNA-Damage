@@ -1,0 +1,38 @@
+<annotation>
+	<folder>images</folder>
+	<filename>140918 24 h 1_9.jpg</filename>
+	<path>D:\ptupt\augmented\training\images\140918 24 h 1_9.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1440</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>0</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>880</xmin>
+			<ymin>900</ymin>
+			<xmax>920</xmax>
+			<ymax>951</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>1</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1407</xmin>
+			<ymin>772</ymin>
+			<xmax>1483</xmax>
+			<ymax>851</ymax>
+		</bndbox>
+	</object>
+</annotation>

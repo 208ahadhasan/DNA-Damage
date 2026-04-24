@@ -1,0 +1,38 @@
+<annotation>
+	<folder>train</folder>
+	<filename>216.jpg</filename>
+	<path>C:\Bu Afia\ptupt\Images\2019_2020\train\216.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1440</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>1</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>432</xmin>
+			<ymin>545</ymin>
+			<xmax>514</xmax>
+			<ymax>614</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>4</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>868</xmin>
+			<ymin>689</ymin>
+			<xmax>1021</xmax>
+			<ymax>753</ymax>
+		</bndbox>
+	</object>
+</annotation>

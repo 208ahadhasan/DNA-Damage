@@ -1,0 +1,5 @@
+/weights/
+/experiments/
+/logs/
+/*.ipynb_checkpoints/
+/data/working/yolo_seg/*.cache

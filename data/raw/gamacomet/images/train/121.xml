@@ -1,0 +1,26 @@
+<annotation>
+	<folder>train</folder>
+	<filename>121.jpg</filename>
+	<path>C:\Bu Afia\ptupt\Images\2019_2020\train\121.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1500</width>
+		<height>1125</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>3</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>883</xmin>
+			<ymin>725</ymin>
+			<xmax>1087</xmax>
+			<ymax>824</ymax>
+		</bndbox>
+	</object>
+</annotation>

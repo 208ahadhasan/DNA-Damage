@@ -1,0 +1,26 @@
+<annotation>
+	<folder>ORIGINAL_w_1500</folder>
+	<filename>016_w_1500.jpg</filename>
+	<path>C:\Bu Afia\ptupt\Images\Comet 2020_Label 1\ORIGINAL_w_1500\016_w_1500.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1500</width>
+		<height>1125</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>4</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>960</xmin>
+			<ymin>841</ymin>
+			<xmax>1272</xmax>
+			<ymax>1024</ymax>
+		</bndbox>
+	</object>
+</annotation>

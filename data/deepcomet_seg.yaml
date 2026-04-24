@@ -1,0 +1,10 @@
+# DeepComet segmentation (head/tail)
+path: .
+train: "E:/DNA Damage/comet-dml/data/working/yolo_seg/images/train"
+val:   "E:/DNA Damage/comet-dml/data/working/yolo_seg/images/val"
+test:  "E:/DNA Damage/comet-dml/data/working/yolo_seg/images/test"
+
+# two classes: id 0=head, id 1=tail
+names:
+  0: head
+  1: tail
